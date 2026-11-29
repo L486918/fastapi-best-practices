@@ -1,0 +1,13 @@
+interface:
+  display_name: FastAPI 项目最佳实践
+  short_description: 生成、重构和维护易读、可扩展的 FastAPI 项目，覆盖架构、测试与升级
+  default_prompt: 使用 $fastapi-best-practices，结合我的需求创建或改进 FastAPI 项目，合理划分模块，补齐测试，并给出运行与维护说明。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

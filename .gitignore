@@ -1,0 +1,23 @@
+# Python and editor caches
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local credentials and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Generated packages
+dist/
+*.zip
+*.tar.gz
